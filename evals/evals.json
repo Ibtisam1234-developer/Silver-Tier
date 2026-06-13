@@ -1,0 +1,11 @@
+{
+  "skill_name": "task-ingestion",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Ingest this email: 'Subject: URGENT: Project Alpha Deadline Slipping. Hi Team, Project Alpha is slipping behind schedule. We need to review the blockers ASAP. This is critical for the January 15th delivery. - Manager'",
+      "expected_output": "A file created in /Needs_Action with frontmatter containing title='Project Alpha Deadline Slipping', priority='urgent', source='Gmail', and description containing the email body.",
+      "files": []
+    }
+  ]
+}

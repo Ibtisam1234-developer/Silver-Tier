@@ -1,0 +1,6 @@
+{
+  "eval_id": 0,
+  "eval_name": "gmail-urgent-ingestion",
+  "prompt": "Ingest this email: 'Subject: URGENT: Project Alpha Deadline Slipping. Hi Team, Project Alpha is slipping behind schedule. We need to review the blockers ASAP. This is critical for the January 15th delivery. - Manager'",
+  "assertions": []
+}

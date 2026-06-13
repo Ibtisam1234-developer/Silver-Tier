@@ -1,0 +1,28 @@
+{
+  "id": "TASK-001",
+  "source": "email",
+  "metadata": {
+    "subject": "URGENT: Project Alpha Deadline Slipping",
+    "sender": "Manager",
+    "received_date": "2026-05-04"
+  },
+  "content": "Hi Team, Project Alpha is slipping behind schedule. We need to review the blockers ASAP. This is critical for the January 15th delivery. - Manager",
+  "priority": "High",
+  "deadline": "2027-01-15",
+  "status": "pending",
+  "extracted_tasks": [
+    {
+      "description": "Review blockers for Project Alpha",
+      "urgency": "ASAP"
+    },
+    {
+      "description": "Assess risk for January 15th delivery",
+      "urgency": "Critical"
+    }
+  ],
+  "proposed_next_steps": [
+    "Identify current blockers across the Project Alpha codebase and documentation.",
+    "Schedule a review session or summarize blockers in a report.",
+    "Communicate status back to Manager."
+  ]
+}

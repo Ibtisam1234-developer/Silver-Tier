@@ -1,0 +1,25 @@
+{
+  "project": "silver-tier",
+  "language": "en",
+  "style": {
+    "verbosity": "concise",
+    "default_output": "bullets_when_helpful"
+  },
+  "safety": {
+    "require_confirmation_for": [
+      "rm",
+      "git reset --hard",
+      "drop database",
+      "production deploy",
+      "spend money",
+      "access external accounts"
+    ]
+  },
+  "conventions": {
+    "paths": {
+      "skills_dir": "skills",
+      "agents_dir": ".claude/agents"
+    }
+  }
+}
+

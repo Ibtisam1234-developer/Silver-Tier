@@ -1,0 +1,36 @@
+INFO:     Started server process [13348]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+DEBUG: Expecting token at E:\Ibtisam-Hack-0\Silver Tier\Vault\token.json
+Polling emails... (DRY_RUN=False)
+Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=886736911074-6ic9p6ktac47l11vbmjslnogrgd2l0m1.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A53226%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.modify&state=K3GUq1FnuD6R2tXBGSAQuLz76Prxu4&code_challenge=4h2VdBE7-KDiYTvrY7xifiUebNLSzrhc5V1oOZ0yRdk&code_challenge_method=S256&access_type=offline
+Processing email: New in Claude Code: Cowork, diff viewer, and more from Claude Team <no-reply@email.claude.com>
+Error polling emails: 'charmap' codec can't encode characters in position 311-360: character maps to <undefined>
+DEBUG: Received POST request at /webhook
+DEBUG: Received Data: {"object": "whatsapp_business_account", "entry": [{"id": "0", "changes": [{"field": "messages", "value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "16505551111", "phone_number_id": "123456123"}, "contacts": [{"profile": {"name": "test user name"}, "wa_id": "16315551181", "user_id": "US.13491208655302741918"}], "messages": [{"id": "ABGGFlA5Fpa", "timestamp": "1504902988", "from": "16315551181", "from_user_id": "US.13491208655302741918", "type": "text", "text": {"body": "this is a text message"}}]}}]}]}
+DEBUG: Creating task for message: this is a text message
+DEBUG: Created task file: E:\Ibtisam-Hack-0\Silver Tier\Vault\Needs_Action\WHATSAPP_20260505165151.md
+INFO:     2a03:2880:f804:2a:::0 - "POST /webhook HTTP/1.1" 200 OK
+Running reasoning loop...
+Task already in progress: EMAIL_19beb95f6611185e.md
+Claimed task: WHATSAPP_20260505165151.md
+Created plan: PLAN_WHATSAPP_20260505165151.md_20260505165152.md
+DEBUG: Received POST request at /webhook
+DEBUG: Received Data: {"object": "whatsapp_business_account", "entry": [{"id": "815545581615544", "changes": [{"value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "15556453739", "phone_number_id": "1099163659948713"}, "contacts": [{"wa_id": "923132143271", "user_id": "PK.1284258763849308"}], "statuses": [{"id": "wamid.HBgMOTIzMTMyMTQzMjcxFQIAERgSNDdDNTVBQjA5NUJBNDMyNEVDAA==", "status": "failed", "timestamp": "1777982197", "recipient_id": "923132143271", "recipient_user_id": "PK.1284258763849308", "errors": [{"code": 131031, "title": "Business Account locked", "message": "Business Account locked", "error_data": {"details": "Business account has been locked."}, "href": "https://developers.facebook.com/docs/whatsapp/cloud-api/support/error-codes/"}]}]}, "field": "messages"}]}]}
+INFO:     2a03:2880:2ff:5e:::0 - "POST /webhook HTTP/1.1" 200 OK
+DEBUG: Received POST request at /webhook
+DEBUG: Received Data: {"object": "whatsapp_business_account", "entry": [{"id": "815545581615544", "changes": [{"value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "15556453739", "phone_number_id": "1099163659948713"}, "contacts": [{"wa_id": "923132143271", "user_id": "PK.1284258763849308"}], "statuses": [{"id": "wamid.HBgMOTIzMTMyMTQzMjcxFQIAERgSRDk3RUVBNDgxQTM3MDBDQzlEAA==", "status": "failed", "timestamp": "1777982587", "recipient_id": "923132143271", "recipient_user_id": "PK.1284258763849308", "errors": [{"code": 131031, "title": "Business Account locked", "message": "Business Account locked", "error_data": {"details": "Business account has been locked."}, "href": "https://developers.facebook.com/docs/whatsapp/cloud-api/support/error-codes/"}]}]}, "field": "messages"}]}]}
+INFO:     2a03:2880:22ff:6:::0 - "POST /webhook HTTP/1.1" 200 OK
+DEBUG: Received POST request at /webhook
+DEBUG: Received Data: {"object": "whatsapp_business_account", "entry": [{"id": "815545581615544", "changes": [{"value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "15556453739", "phone_number_id": "1099163659948713"}, "contacts": [{"profile": {"name": "Quratulain"}, "wa_id": "923132143271", "user_id": "PK.1284258763849308"}], "messages": [{"from": "923132143271", "from_user_id": "PK.1284258763849308", "id": "wamid.HBgMOTIzMTMyMTQzMjcxFQIAEhggQTU3MDJDMjA5MkJEODVFNkYwNDgxMTJCMTUwRjJEMUIA", "timestamp": "1777982647", "text": {"body": "Hi"}, "type": "text"}]}, "field": "messages"}]}]}
+DEBUG: Creating task for message: Hi
+DEBUG: Created task file: E:\Ibtisam-Hack-0\Silver Tier\Vault\Needs_Action\WHATSAPP_20260505170404.md
+INFO:     2a03:2880:2ff:54:::0 - "POST /webhook HTTP/1.1" 200 OK
+Running reasoning loop...
+Task already in progress: EMAIL_19beb95f6611185e.md
+Claimed task: WHATSAPP_20260505170404.md
+Created plan: PLAN_WHATSAPP_20260505170404.md_20260505170405.md
+DEBUG: Received POST request at /webhook
+DEBUG: Received Data: {"object": "whatsapp_business_account", "entry": [{"id": "815545581615544", "changes": [{"value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "15556453739", "phone_number_id": "1099163659948713"}, "contacts": [{"wa_id": "923132143271", "user_id": "PK.1284258763849308"}], "statuses": [{"id": "wamid.HBgMOTIzMTMyMTQzMjcxFQIAERgSOTc5MTIzRTMwMzc5NjQ3REI2AA==", "status": "failed", "timestamp": "1777982654", "recipient_id": "923132143271", "recipient_user_id": "PK.1284258763849308", "errors": [{"code": 131031, "title": "Business Account locked", "message": "Business Account locked", "error_data": {"details": "Business account has been locked."}, "href": "https://developers.facebook.com/docs/whatsapp/cloud-api/support/error-codes/"}]}]}, "field": "messages"}]}]}
+INFO:     2a03:2880:10ff:4e:::0 - "POST /webhook HTTP/1.1" 200 OK

@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "name": "daily_briefing",
+      "time": "08:00",
+      "command": "python orchestrator.py --task summarize_needs_action",
+      "description": "Morning summary of all pending items"
+    },
+    {
+      "name": "linkedin_queue_check",
+      "interval_minutes": 60,
+      "command": "python linkedin_poster.py --check-queue",
+      "description": "Check for approved LinkedIn posts to publish"
+    },
+    {
+      "name": "vault_cleanup",
+      "time": "23:00",
+      "command": "python orchestrator.py --task archive_old_done_items",
+      "description": "Archive Done items older than 7 days"
+    },
+    {
+      "name": "dashboard_refresh",
+      "interval_minutes": 15,
+      "command": "python orchestrator.py --task refresh_dashboard",
+      "description": "Keep Dashboard.md current"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{"object": "whatsapp_business_account", "entry": [{"id": "0", "changes": [{"field": "messages", "value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "16505551111", "phone_number_id": "123456123"}, "contacts": [{"profile": {"name": "test user name"}, "wa_id": "16315551181", "user_id": "US.13491208655302741918"}], "messages": [{"id": "ABGGFlA5Fpa", "timestamp": "1504902988", "from": "16315551181", "from_user_id": "US.13491208655302741918", "type": "text", "text": {"body": "this is a text message"}}]}}]}]}
+
+--- New Request 2026-05-05T16:51:51.765363 ---
+Payload: {"object": "whatsapp_business_account", "entry": [{"id": "0", "changes": [{"field": "messages", "value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "16505551111", "phone_number_id": "123456123"}, "contacts": [{"profile": {"name": "test user name"}, "wa_id": "16315551181", "user_id": "US.13491208655302741918"}], "messages": [{"id": "ABGGFlA5Fpa", "timestamp": "1504902988", "from": "16315551181", "from_user_id": "US.13491208655302741918", "type": "text", "text": {"body": "this is a text message"}}]}}]}]}
+
+--- New Request 2026-05-05T16:56:34.795166 ---
+Payload: {"object": "whatsapp_business_account", "entry": [{"id": "815545581615544", "changes": [{"value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "15556453739", "phone_number_id": "1099163659948713"}, "contacts": [{"wa_id": "923132143271", "user_id": "PK.1284258763849308"}], "statuses": [{"id": "wamid.HBgMOTIzMTMyMTQzMjcxFQIAERgSNDdDNTVBQjA5NUJBNDMyNEVDAA==", "status": "failed", "timestamp": "1777982197", "recipient_id": "923132143271", "recipient_user_id": "PK.1284258763849308", "errors": [{"code": 131031, "title": "Business Account locked", "message": "Business Account locked", "error_data": {"details": "Business account has been locked."}, "href": "https://developers.facebook.com/docs/whatsapp/cloud-api/support/error-codes/"}]}]}, "field": "messages"}]}]}
+
+--- New Request 2026-05-05T17:03:04.509475 ---
+Payload: {"object": "whatsapp_business_account", "entry": [{"id": "815545581615544", "changes": [{"value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "15556453739", "phone_number_id": "1099163659948713"}, "contacts": [{"wa_id": "923132143271", "user_id": "PK.1284258763849308"}], "statuses": [{"id": "wamid.HBgMOTIzMTMyMTQzMjcxFQIAERgSRDk3RUVBNDgxQTM3MDBDQzlEAA==", "status": "failed", "timestamp": "1777982587", "recipient_id": "923132143271", "recipient_user_id": "PK.1284258763849308", "errors": [{"code": 131031, "title": "Business Account locked", "message": "Business Account locked", "error_data": {"details": "Business account has been locked."}, "href": "https://developers.facebook.com/docs/whatsapp/cloud-api/support/error-codes/"}]}]}, "field": "messages"}]}]}
+
+--- New Request 2026-05-05T17:04:04.832978 ---
+Payload: {"object": "whatsapp_business_account", "entry": [{"id": "815545581615544", "changes": [{"value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "15556453739", "phone_number_id": "1099163659948713"}, "contacts": [{"profile": {"name": "Quratulain"}, "wa_id": "923132143271", "user_id": "PK.1284258763849308"}], "messages": [{"from": "923132143271", "from_user_id": "PK.1284258763849308", "id": "wamid.HBgMOTIzMTMyMTQzMjcxFQIAEhggQTU3MDJDMjA5MkJEODVFNkYwNDgxMTJCMTUwRjJEMUIA", "timestamp": "1777982647", "text": {"body": "Hi"}, "type": "text"}]}, "field": "messages"}]}]}
+
+--- New Request 2026-05-05T17:04:11.274619 ---
+Payload: {"object": "whatsapp_business_account", "entry": [{"id": "815545581615544", "changes": [{"value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "15556453739", "phone_number_id": "1099163659948713"}, "contacts": [{"wa_id": "923132143271", "user_id": "PK.1284258763849308"}], "statuses": [{"id": "wamid.HBgMOTIzMTMyMTQzMjcxFQIAERgSOTc5MTIzRTMwMzc5NjQ3REI2AA==", "status": "failed", "timestamp": "1777982654", "recipient_id": "923132143271", "recipient_user_id": "PK.1284258763849308", "errors": [{"code": 131031, "title": "Business Account locked", "message": "Business Account locked", "error_data": {"details": "Business account has been locked."}, "href": "https://developers.facebook.com/docs/whatsapp/cloud-api/support/error-codes/"}]}]}, "field": "messages"}]}]}
+
+--- New Request 2026-05-05T23:59:40.573479 ---
+Payload: {"object": "whatsapp_business_account", "entry": [{"id": "0", "changes": [{"field": "messages", "value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "16505551111", "phone_number_id": "123456123"}, "contacts": [{"profile": {"name": "test user name"}, "wa_id": "16315551181", "user_id": "US.13491208655302741918"}], "messages": [{"id": "ABGGFlA5Fpa", "timestamp": "1504902988", "from": "16315551181", "from_user_id": "US.13491208655302741918", "type": "text", "text": {"body": "this is a text message"}}]}}]}]}
+
+--- New Request 2026-05-06T00:12:56.359449 ---
+Payload: {"object": "whatsapp_business_account", "entry": [{"id": "815545581615544", "changes": [{"value": {"messaging_product": "whatsapp", "metadata": {"display_phone_number": "15556453739", "phone_number_id": "1099163659948713"}, "contacts": [{"profile": {"name": "Quratulain"}, "wa_id": "923132143271", "user_id": "PK.1284258763849308"}], "messages": [{"from": "923132143271", "from_user_id": "PK.1284258763849308", "id": "wamid.HBgMOTIzMTMyMTQzMjcxFQIAEhgWM0VCMEY3MTQwNkFBNDM4RTk2MEE1NQA=", "timestamp": "1778008377", "text": {"body": "urgent"}, "type": "text"}]}, "field": "messages"}]}]}
+
+--- New Request 2026-06-11T15:10:35.895034 ---
+Payload: {"entry": [{"changes": [{"value": {"messages": [{"from": "1234567890", "text": {"body": "Hello, this is a test message!"}}]}}]}]}
+
+--- New Request 2026-06-11T15:14:07.163474 ---
+Payload: {"entry": [{"changes": [{"value": {"messages": [{"from": "9876543210", "text": {"body": "This is the demo task for the video."}}]}}]}]}
+
+--- New Request 2026-06-11T22:43:13.324825 ---
+Payload: {"entry": [{"changes": [{"value": {"messages": [{"from": "9876543210", "text": {"body": "Practice demo message."}}]}}]}]}
+
+--- New Request 2026-06-11T22:49:12.024943 ---
+Payload: {"entry": [{"changes": [{"value": {"messages": [{"from": "9876543210", "text": {"body": "Practice demo - Automated Reply."}}]}}]}]}
+
+--- New Request 2026-06-11T22:52:42.052337 ---
+Payload: {"entry": [{"changes": [{"value": {"messages": [{"from": "923332191214", "text": {"body": "Practice demo - Real Number."}}]}}]}]}
+
+--- New Request 2026-06-12T00:09:22.582702 ---
+Payload: {"entry": [{"changes": [{"value": {"messages": [{"from": "923332191214", "text": {"body": "Final demo message - trigger automated reply."}}]}}]}]}
+
+--- New Request 2026-06-12T00:14:08.468535 ---
+Payload: {"entry": [{"changes": [{"value": {"messages": [{"from": "923332191214", "text": {"body": "Final demo message - trigger automated reply."}}]}}]}]}
+
+--- New Request 2026-06-12T00:18:33.537276 ---
+Payload: {"entry": [{"changes": [{"value": {"messages": [{"from": "923332191214", "text": {"body": "Final demo message - trigger automated reply."}}]}}]}]}
